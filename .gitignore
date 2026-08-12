@@ -1,0 +1,7 @@
+# Configuración local de Claude Code (rutas y permisos de esta máquina)
+.claude/
+
+# Basura de Windows y OneDrive
+Thumbs.db
+desktop.ini
+*.tmp
